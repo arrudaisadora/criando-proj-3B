@@ -1,0 +1,15 @@
+        .container {
+            display: flex;
+            background-color: #556B2F;
+        width: 80%;
+        }
+
+        h1{
+            font-size: 40px;
+            margin: 20px;
+        }
+
+        h2{
+            font-size: 30px;
+            text-align: center;
+        }
